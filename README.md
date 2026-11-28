@@ -1,6 +1,6 @@
 # I'm a front-end developer. Hi! 👋
 
-30 y.o.  •  :fr:
+31 y.o.  •  :fr:
 
 Trusted technologies:
 
